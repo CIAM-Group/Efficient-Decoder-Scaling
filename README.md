@@ -2,7 +2,7 @@
 
 This repository contains the code for our NeurIPS 2026 paper. We study how to efficiently scale the decoders of constructive neural routing solvers.
 
-**[Paper (OpenReview)](https://openreview.net/pdf?id=oZT5mxz9Nn)** · **[Dataset (Google Drive)](https://drive.google.com/drive/folders/1ELm1mUkOwekWv0_q3y9aZVfsWjTm08zY?usp=drive_link)**
+**[Paper (OpenReview)](https://openreview.net/pdf?id=oZT5mxz9Nn)** · **[Dataset (Google Drive)](https://drive.google.com/drive/folders/1ELm1mUkOwekWv0_q3y9aZVfsWjTm08zY?usp=sharing)**
 
 ## Dependencies
 
